@@ -1,0 +1,7 @@
+rollback_thresholds:
+ error_rate_percent: 2.5
+ p95_latency_ms: 800
+ failed_checkouts_per_min: 5
+on_trigger:
+ action: revert_canary
+ notify: "#release-ops"
