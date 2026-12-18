@@ -1,0 +1,5 @@
+# Production Go-Live Checklist
+- [x] Database migrations verified in staging
+- [ ] Alerting dashboards linked to release tag
+- [ ] On-call engineer confirmed for 24h watch
+- [ ] Customer support macro docs published
